@@ -33,13 +33,15 @@ receipt anyone can re-run.
 
 ## Try it
 
+> **Not on PyPI yet.** Until it is, run the commands below from GitHub, for example
+> `uvx --from git+https://github.com/AdityaTummuri/QEDCode qedcode try`
+> (and `uv tool install git+https://github.com/AdityaTummuri/QEDCode` to keep it).
+
 ```bash
 uvx qedcode try      # three AI "fixes" to one bug, graded in a few seconds
 uvx qedcode check    # grade the uncommitted changes in your repository
 uv tool install qedcode                # keep it: `qed` on your PATH
 ```
-
-Until the package is on PyPI, put `--from git+https://github.com/AdityaTummuri/QEDCode` after `uvx`.
 
 ```text
 An AI agent "fixed" one bug three times. QEDCode grades each change (no model).
